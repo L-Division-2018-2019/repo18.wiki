@@ -1,7 +1,7 @@
 ##  Components and sub components
 
 | sl no | Components or parts used|  Mechanism/working Principle identified             | Links                          |
-|-------|-------------------------|-----------------------------------------------------|--------------------------------|
+|:------|-------------------------|-----------------------------------------------------|--------------------------------|
 |1|Motor|The motor powers a propeller. To steer a boat with an outboard motor, you simply tilt the whole motor casing so the propeller pushes the water away from it at an angle. |https://www.explainthatstuff.com/outboardmotors.html|
 |2|Gear|Gears are mechanisms that mesh together via teeth and are used to transmit rotary motion from one shaft to another|https://www.creativemechanisms.com/gears|
 |3|Shaft|Transmit torque from motor to chain drive|http://ijsart.com/Content/PDFDocuments/IJSARTV3I1117780.pdf|
