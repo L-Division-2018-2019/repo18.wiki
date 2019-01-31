@@ -1,3 +1,38 @@
+## Need statement
+As a part of sustainable development initiative, Government of india is very keen on building a machine which will be used for cleaning beaches.
+
+
+
+## Introduction
+The progress in various fields of robotics improves people quality life and their environment. In the current context of environment protection and care, waste collectors robots loom large, because they locate, collect and dispose garbage in a controlled, autonomous and fast way. In this specific case we are trying to implement an autonomous robot capable to navigate in sand as well as water , collecting cans and floating waste from the water transporting them to a particular deposit. Developing waste collectors robots is currently a research and investment matter, so this document presents an efficient solution to the problem of accumulation of garbage on the beaches and water bodies.[1]
+
+For more information follow the below link.
+
+1.http://www.sistemaolimpo.org/midias/uploads/d7abd08b1e341fcd029c5ca0e3ca2218.pdf
+
+## Existing solutions
+Most of the existing solution require human interference on the machine which is not easy. There is a need for a machine which can be controlled from a place on the land which makes it easier and more comfortable and easier for the user.
+## 1. lake cleaning machine
+* it picks the weed from the root  Lays it on the ground.
+
+![](https://i.ytimg.com/vi/obm2dwwPu_g/maxresdefault.jpg)                                                
+
+## 2. Self  removal
+* people go on boats and remove waste from their hand
+
+![](http://www.xinhuanet.com/english/europe/2018-08/21/137405717_15348080596431n.jpg)
+     
+##  3.shore conveyor 
+ * The waste particles move from the lower part of conveyor belt to the upper Part
+
+![](https://i.ytimg.com/vi/RLeK6Ve6IPs/maxresdefault.jpg)   
+     
+## 4.Weed harvester
+* removes waste and other waste through an belt mechanism
+
+ ![](http://www.aquarius-systems.com/UserData/userfiles/image/HM220.jpg)
+
+
 ##  Components and sub components
 
 | sl no | Components or parts used|  Mechanism/working Principle identified             | Links                          |
