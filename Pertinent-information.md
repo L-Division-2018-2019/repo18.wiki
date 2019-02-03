@@ -13,22 +13,22 @@ For more information follow the below link.
 ## Existing solutions
 Most of the existing solution require human interference on the machine which is not easy. There is a need for a machine which can be controlled from a place on the land which makes it easier and more comfortable and easier for the user.
 ## 1. lake cleaning machine
-* it picks the weed from the root  Lays it on the ground.
+* it picks the weed from the root and Lays it on the ground.
 
 ![](https://i.ytimg.com/vi/obm2dwwPu_g/maxresdefault.jpg)                                                
 
 ## 2. Self  removal
-* people go on boats and remove waste from their hand
+* people go on boats and remove waste through their hand
 
 ![](http://www.xinhuanet.com/english/europe/2018-08/21/137405717_15348080596431n.jpg)
      
 ##  3.shore conveyor 
- * The waste particles move from the lower part of conveyor belt to the upper Part
+ * The waste particles move from the lower part of conveyor belt to the upper Part and dumped aside
 
 ![](https://i.ytimg.com/vi/RLeK6Ve6IPs/maxresdefault.jpg)   
      
 ## 4.Weed harvester
-* removes waste and other waste through an belt mechanism
+* removes weed and other waste through an belt mechanism
 
  ![](http://www.aquarius-systems.com/UserData/userfiles/image/HM220.jpg)
 
