@@ -99,7 +99,7 @@ basis of interest
 
 ![](https://keyassets.timeincuk.net/inspirewp/live/wp-content/uploads/sites/2/2014/12/Gear-article-main-pic-3.jpg)
 
-### 3.	Signal receiver in tv :-
+### 3.	Signal receiver in tv : 
 the signal transmitted from the remote through a rf
 transmitter is received through a rf receiver present in the 
 tv. Learning this helps us to understand how to 
@@ -107,13 +107,13 @@ control the bot from the remote
 
 ![](http://3.bp.blogspot.com/-nCOS07yErko/VQ1iOw_MMfI/AAAAAAAAAQ0/bOgavH2zm-Q/s1600/LOCAL%2BRECEIVER.png)
 
-###        4. App to control motion: -
+###  4. App to control motion: 
 The App control the motion of boat through the Arduino which is coded to do the task
 
 ![](https://cdn.shopify.com/s/files/1/1331/7843/products/pdd_ft04_large.jpg?v=1505986955)
 
 
-## Price of existing solution :–	
+## Price of existing solution : 	
    69,970 – 3,49,850(price of the small scale weed harvester) 
 
 ## References :
