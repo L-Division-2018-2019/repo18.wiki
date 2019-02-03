@@ -48,6 +48,33 @@ Most of the existing solution require human interference on the machine which is
 |9|Propeller|propeller works by thrusting a column of water away from the main body of the ship, thereby producing a reactive force that moves the boat forward.|https://www.quora.com/How-does-a-propeller-work-under-water|
 |10|Rf transmitter|An RF module  is a small electronic device used to transmit and/or receive radio signals between two devices|https://en.wikipedia.org/wiki/RF_module|
 
+## Concepts for Design
+
+   ### Concept 1: Conveyor Belt 
+
+![](http://www.scanbelt.com/files/billeder/Cases/Stream_cleaner_.jpg)   
+            
+ Mechanism: *   It takes the waste by the conveyer belt and puts it at the back
+                     in a container.
+
+###  Concept 2 :Lifting Machine 
+
+![](http://krisdedecker.typepad.com/.a/6a00e0099229e8883301156ff3ae43970c-700wi)
+
+  Mechanism : * it lifts the all plastic and floating materials
+
+###  Concept 3: Sucking 
+
+![](https://www.buyandsellph.com/files.db/items/large/QDBGBbFUDBFYTDBJVDbNTBBG1.jpg)
+
+Mechanism : *it sucks all the waste materials inside the boat
+
+###  Concept 4: fishing net
+
+![](https://images-na.ssl-images-amazon.com/images/I/61Zjwni4VlL._SL500_AC_SS350_.jpg)
+
+ Mechanism : * it collects all the waste materials inside the water in net 
+
 
 ## Observation 
 ### 1.Chain mechanism : 
