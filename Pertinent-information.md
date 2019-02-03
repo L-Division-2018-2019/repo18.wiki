@@ -75,6 +75,15 @@ Mechanism : *it sucks all the waste materials inside the boat
 
  Mechanism : * it collects all the waste materials inside the water in net 
 
+## DIY Projects : 
+
+Below are the following links related to our projects
+* https://www.youtube.com/watch?v=j49T4-yNe80
+* https://www.youtube.com/watch?v=fqd_RcD49ME
+* https://www.youtube.com/watch?v=uU0FReeKvWo
+* http://www.dronyx.com/solarino-beach-cleaner-robot/
+* https://www.youtube.com/watch?v=tiD65VBrrRM
+
 
 ## Observation 
 ### 1.Chain mechanism : 
