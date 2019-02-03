@@ -67,7 +67,7 @@ Priority among the various objectives is set through a technique called pairwise
 2. The waste collected must be stored in the container.
 
 ## Problem definition version 1.3
-###" Design a beach cleaning robot which must be stable enough to float on the water and run on the sand,it should be affordable,user friendly and with good battery backup.The weight of the robot must not exceed 5kg's and should not cost more than 4000/- Rupees.The dimensions of the robot should not exceed 2ft*1ft*1ft.And the project must be completed with 20-25 days. The robot should be able to collect the waste from water as well as on beach and store in the container."  
+### " Design a beach cleaning robot which must be stable enough to float on the water and run on the sand,it should be affordable,user friendly and with good battery backup.The weight of the robot must not exceed 5kg's and should not cost more than 4000/- Rupees.The dimensions of the robot should not exceed 2ft*1ft*1ft.And the project must be completed with 20-25 days. The robot should be able to collect the waste from water as well as on beach and store in the container."  
 
 
 
