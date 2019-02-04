@@ -28,26 +28,26 @@ Following was the information obtained through basic research and customer inter
 |4|The product must be affordable.|The total price of the robot must not exceed 4000/- Rupees.|
 
 ### 1.1 Prepare a list of design objectives 
-1. The product should be user friendly.
-2. The product should be stable.
+1. The product should be easy to use .
+2. The product should be able to float on water as well as beach(stable).
 3. The product must be affordable.
 4. The product must be durable.
-5. The product should have good battery backup.
+5. The product should clean a good range of water/sand in less time.
 
 ### 1.2 Prioritize the identified design objectives.
 Priority among the various objectives is set through a technique called pairwise comparison chart(PCC).
 
-|Objectives|User friendly|Stable|Affordable|Battery backup|Score|
-|----------|-------------|------|----------|--------------|-----|
-|User friendly|****|0|0|1|1|
+|Objectives|Easy to use|Stable|Affordable|Battery backup|Score|
+|----------|-----------|------|----------|--------------|-----|
+|Easy to use|****|0|0|1|1|
 |Stable|1|****|1|1|3|
 |Affordable|1|0|****|1|2|
 |Battery backup|0|0|0|****|0|
 
 ### Rank the objectives in order of decreasing value of importance and the list is
-1. Stability.
+1. capable to move on water as well as beach (Stable).
 2. Affordable.
-3. User friendly.
+3. easy to use.
 4. Battery backup.
 
 ## Problem Definition version 1.1
@@ -57,17 +57,18 @@ Priority among the various objectives is set through a technique called pairwise
 1. Weight of the product must not exceed 5kg's.
 2. Price of the robot must not exceed 4000/- Rupees.
 3. The project should be completed within 20-25 days.
-4. The dimension should not exceed 2ft*1ft*1ft.
+4. The dimension should not exceed 2ftx1ftx1ft.
 
 ## Problem definition version 1.2
-### " Design a beach cleaning robot which must be stable enough to float on the water and run on the sand,it should be affordable,user friendly and with good battery backup.The weight of the robot must not exceed 5kg's and should not cost more than 4000/- Rupees.The dimensions of the robot should not exceed 2ft*1ft*1ft.And the project must be completed with 20-25 days."
+### " Design a beach cleaning robot which must be stable enough to float on the water and run on the sand,it should be affordable,user friendly and with good battery backup.The weight of the robot must not exceed 5kg's and should not cost more than 4000/- Rupees.The dimensions of the robot should not exceed 2ftx1ftx1ft.And the project must be completed with 20-25 days."
 
 ## 1.3 Identify functions
-1. The robot should be able to collect the waste floating on water as well as on beach.
-2. The waste collected must be stored in the container.
+1. The robot should be able to sense the waste floating on water as well as on beach.
+2. The robot must be able to collect the waste and dump in the container.
+3. The robot must be able to alert the user after container is filler
 
 ## Problem definition version 1.3
-### " Design a beach cleaning robot which must be stable enough to float on the water and run on the sand,it should be affordable,user friendly and with good battery backup.The weight of the robot must not exceed 5kg's and should not cost more than 4000/- Rupees.The dimensions of the robot should not exceed 2ft*1ft*1ft.And the project must be completed with 20-25 days. The robot should be able to collect the waste from water as well as on beach and store in the container."  
+### " Design a beach cleaning robot which must be stable enough to float on the water and run on the sand,it should be affordable,user friendly and with good battery backup.The weight of the robot must not exceed 5kg's and should not cost more than 4000/- Rupees.The dimensions of the robot should not exceed 2ft*1ft*1ft.And the project must be completed within 20-25 days. The robot should be able to sense the waste from water as well as on beach and collect it in the container and alert the user after container is filled."  
 
 
 
