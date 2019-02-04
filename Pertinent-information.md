@@ -115,6 +115,7 @@ The App control the motion of boat through the Arduino which is coded to do the 
 
 ## Price of existing solution : 	
    69,970 – 3,49,850(price of the small scale weed harvester) 
+https://dir.indiamart.com/coimbatore/harvester.html
 
 ## References :
    1.	Sheikh md shaded md Rafique, Dr. Akash langde (2017), design and fabrication of river cleaning machine, IJSART, 3(11) ,8-18
