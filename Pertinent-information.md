@@ -4,7 +4,7 @@ As a part of sustainable development initiative, Government of india is very kee
 
 
 ## Introduction
-The progress in various fields of robotics improves people quality life and their environment. In the current context of environment protection and care, waste collectors robots loom large, because they locate, collect and dispose garbage in a controlled, autonomous and fast way. In this specific case we are trying to implement an autonomous robot capable to navigate in sand as well as water , collecting cans and floating waste from the water transporting them to a particular deposit. Developing waste collectors robots is currently a research and investment matter, so this document presents an efficient solution to the problem of accumulation of garbage on the beaches and water bodies.[1]
+The progress in various fields of robotics improves people quality life and their environment. In the current context of environment protection and care, waste collectors robots boom large, because they locate, collect and dispose garbage in a controlled, autonomous and fast way. In this specific case we are trying to implement an autonomous robot capable to navigate in sand as well as water , collecting cans and floating waste from the water transporting them to a particular deposit. Developing waste collectors robots is currently a research and investment matter, so this document presents an efficient solution to the problem of accumulation of garbage on the beaches and water bodies.[1]
 
 For more information follow the below link.
 
