@@ -27,6 +27,15 @@ Following was the information obtained through basic research and customer inter
 |3|User requires good battery backup.|The robot should be able to work efficiently at least 3 hours when fully charged|
 |4|The product must be affordable.|The total price of the robot must not exceed 4000/- Rupees.|
 
+|components|quantity|cost|
+|----------|--------|----|
+|Gear|4|800|
+|Motors|2|300|
+|Propellers|2|1000|
+|Battery|1|450|
+|micro controller and others|1|500|
+|Total||3050|
+
 ### 1.1 Prepare a list of design objectives 
 1. The product should be easy to use .
 2. The product should be able to float on water as well as beach(stable).
