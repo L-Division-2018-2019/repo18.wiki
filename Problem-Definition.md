@@ -46,18 +46,16 @@ Following was the information obtained through basic research and customer inter
 ### 1.2 Prioritize the identified design objectives.
 Priority among the various objectives is set through a technique called pairwise comparison chart(PCC).
 
-|Objectives|Easy to use|Stable|Affordable|Battery backup|Score|
-|----------|-----------|------|----------|--------------|-----|
+|Objectives|Easy to use|Stable|Affordable|Score|
+|----------|-----------|------|----------|-----|
 |Easy to use|****|0|0|1|1|
 |Stable|1|****|1|1|3|
 |Affordable|1|0|****|1|2|
-|Battery backup|0|0|0|****|0|
 
 ### Rank the objectives in order of decreasing value of importance and the list is
 1. capable to move on water as well as beach (Stable).
 2. Affordable.
 3. easy to use.
-4. Battery backup.
 
 ## Problem Definition version 1.1
 ### "Design a beach cleaning robot which must be stable enough to float on the water and run on the sand,it should be affordable,user friendly and with good battery backup"
@@ -65,7 +63,7 @@ Priority among the various objectives is set through a technique called pairwise
 ## 1.2 Identify constraints
 1. Weight of the product must not exceed 5kg's.
 2. Price of the robot must not exceed 4000/- Rupees.
-3. The project should be completed within 20-25 days.
+3. The project should be completed within given time.
 4. The dimension should not exceed 2ftx1ftx1ft.
 
 ## Problem definition version 1.2
