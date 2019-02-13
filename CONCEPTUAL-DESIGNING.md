@@ -39,5 +39,4 @@
 ![whatsapp image 2019-02-13 at 6 12 41 pm 1](https://user-images.githubusercontent.com/46965472/52738039-c169b700-2ff3-11e9-9c7e-0838bf17fef3.jpeg)
                               
 ### 2.For Beach 
-
-
+![whatsapp image 2019-02-13 at 6 12 41 pm](https://user-images.githubusercontent.com/46965472/52738056-d1819680-2ff3-11e9-98b1-14686ceb66cf.jpeg)
