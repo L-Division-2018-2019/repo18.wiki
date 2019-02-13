@@ -9,6 +9,15 @@
 ![](https://user-images.githubusercontent.com/42349389/46080098-98689700-c1b6-11e8-9b26-49742988f4f3.JPG)
 ![](https://user-images.githubusercontent.com/42349389/46080131-b33b0b80-c1b6-11e8-8be3-a157fecb2b38.JPG)
 
+## Functions
+
+1.Has a tank which is used to store the collected waste<br>
+2.Has an alert button which alerts on tank being filled and emptied<br>
+3.Controlled Via Phone OR Remote<br>
+4.Would be able of move on sand as well as float on water<br>
+
+<img width="528" alt="screenshot 1" src="https://user-images.githubusercontent.com/46965472/52737075-7484e100-2ff1-11e9-9ddb-aca80b0c6690.png">
+
 
 
 ## List of inputs, outputs of the system: -
