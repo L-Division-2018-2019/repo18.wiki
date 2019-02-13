@@ -31,3 +31,13 @@
 
 ## Morphological Chart
 ![](https://user-images.githubusercontent.com/42349389/46080268-1dec4700-c1b7-11e8-9184-18f662b21e75.JPG)
+
+## DESIGNS
+### conveyer belt and comb 
+
+### 1.For Water
+![whatsapp image 2019-02-13 at 6 12 41 pm 1](https://user-images.githubusercontent.com/46965472/52738039-c169b700-2ff3-11e9-9c7e-0838bf17fef3.jpeg)
+                              
+### 2.For Beach 
+
+
