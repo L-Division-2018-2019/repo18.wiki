@@ -16,7 +16,7 @@
 3.Controlled Via Phone OR Remote<br>
 4.Would be able of move on sand as well as float on water<br>
 
-<img width="528" alt="screenshot 1" src="https://user-images.githubusercontent.com/46965472/52737075-7484e100-2ff1-11e9-9ddb-aca80b0c6690.png">
+<img width="594" alt="screenshot 1" src="https://user-images.githubusercontent.com/46965472/52739147-46ee6680-2ff6-11e9-9015-176da159e3ea.png">
 
 
 
