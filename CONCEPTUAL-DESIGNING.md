@@ -33,10 +33,16 @@
 ![](https://user-images.githubusercontent.com/42349389/46080268-1dec4700-c1b7-11e8-9184-18f662b21e75.JPG)
 
 ## DESIGNS
-### conveyer belt and comb 
+### 1.conveyer belt and comb 
 
 ### 1.For Water
 ![whatsapp image 2019-02-13 at 6 12 41 pm 1](https://user-images.githubusercontent.com/46965472/52738039-c169b700-2ff3-11e9-9c7e-0838bf17fef3.jpeg)
                               
 ### 2.For Beach 
 ![whatsapp image 2019-02-13 at 6 12 41 pm](https://user-images.githubusercontent.com/46965472/52738056-d1819680-2ff3-11e9-98b1-14686ceb66cf.jpeg)
+
+### 2. Buldozing (Tubes and chain)
+* Tube: float on water
+* Chain: run on beach
+
+![whatsapp image 2019-02-13 at 6 27 56 pm](https://user-images.githubusercontent.com/46965472/52738721-473a3200-2ff5-11e9-8315-622a06fa1a7b.jpeg)
