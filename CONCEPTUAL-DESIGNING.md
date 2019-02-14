@@ -20,10 +20,10 @@
 
 ## Functions
 
-1.Has a tank which is used to store the collected waste<br>
-2.Has an alert button which alerts on tank being filled and emptied<br>
-3.Controlled Via Phone OR Remote<br>
-4.Would be able of move on sand as well as float on water<br>
+1.Receiving inputs<br>
+2.Movement of bot on sand and water<br>
+3.Collecting the waste<br>
+4.Disposing of waste<br>
 
 
 ![screenshot 2](https://user-images.githubusercontent.com/46965472/52743707-a9e4fb00-3000-11e9-9848-b7c7e283e0be.png)
