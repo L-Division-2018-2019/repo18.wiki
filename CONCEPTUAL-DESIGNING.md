@@ -13,7 +13,7 @@
 ***
 
 
-##  Case Diagram : 
+##  User interaction system behavior table: 
 ![](https://user-images.githubusercontent.com/42349389/46079528-feecb580-c1b4-11e8-8c27-a289491a9658.JPG)
 
 ***
