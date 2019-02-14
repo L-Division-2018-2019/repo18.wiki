@@ -14,8 +14,28 @@
 
 
 ##  User interaction system behavior table: 
-![](https://user-images.githubusercontent.com/42349389/46079528-feecb580-c1b4-11e8-8c27-a289491a9658.JPG)
 
+### Receiving inputs
+|User action|System behavior|
+|-----------|---------------|
+|Giving inputs|turning on|
+||movement of conveyer|
+### Movement of bot
+|User interaction|System behavior|
+|----------------|---------------|
+|controlling|on sand |
+||Movement of wheels / chain|
+||On water|
+||Movement of propellers|
+### Collecting the waste
+|User interaction|System behavior|
+|----------------|---------------|
+||lifting of waste using belt/shovel|
+||dumping into container|
+### Disposing
+|User interaction|System behavior|
+|----------------|---------------|
+|giving command|hydraulic lift lifts up the container and dumps|
 ***
 
 ## Functions
