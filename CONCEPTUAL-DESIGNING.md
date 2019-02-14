@@ -6,7 +6,8 @@
 
 
 ## Black Box
-![screenshot 3](https://user-images.githubusercontent.com/46965472/52744962-fa118c80-3003-11e9-8b7a-822bc6215c7f.png)
+![screenshot 4](https://user-images.githubusercontent.com/46965472/52760554-01518e00-3036-11e9-8dff-59af0662c002.png)
+
 
 
 ***
