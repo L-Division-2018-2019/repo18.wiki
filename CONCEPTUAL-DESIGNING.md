@@ -26,7 +26,7 @@
 4.Disposing of waste<br>
 
 
-![screenshot 2](https://user-images.githubusercontent.com/46965472/52743707-a9e4fb00-3000-11e9-9848-b7c7e283e0be.png)
+![screenshot 5](https://user-images.githubusercontent.com/46965472/52762641-7032e500-303e-11e9-9d0f-ff8499f9b910.png)
 
 
 ***
