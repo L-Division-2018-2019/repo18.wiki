@@ -61,7 +61,7 @@
 
 ***
 
-### 2. Buldozing (Tubes and chain)
+### 2. Shovel(Tubes and catterpillar chain)
 * Tube: float on water
 * Chain: run on beach
 
