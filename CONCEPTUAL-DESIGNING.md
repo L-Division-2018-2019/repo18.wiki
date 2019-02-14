@@ -32,14 +32,6 @@
 ***
 
 
-
-## List of inputs, outputs of the system: -
-
-![](https://user-images.githubusercontent.com/42349389/46079579-23e12880-c1b5-11e8-825f-82d24fe97357.JPG)
-
-***
-
-
 ## Glass box
 
 ![](https://user-images.githubusercontent.com/42349389/46080227-001ee200-c1b7-11e8-9cad-a48ce21e7220.JPG)
