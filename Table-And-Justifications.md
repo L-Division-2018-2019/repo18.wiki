@@ -51,6 +51,48 @@ Efficiency|8
 
 ## The best concept selected
 
+|SI.NO|Sub System|
+|-----|----------|
+|1|Movement|
+|2|Collection of Waste
+|3|Dumping
+
+1.Sub System 1
+
+
+|**|Sub System 2|Sub System 3| 
+|--|------------|------------|
+|Energy Interaction|1|1|
+|Data Interaction|0|0|
+|Material Interaction|1|1|
+|Spatial Interaction|0|0|
+
+2.Sub System 2
+
+|**|Sub System 1|Sub System 3| 
+|--|------------|------------|
+|Energy Interaction|1|1|
+|Data Interaction|0|0|
+|Material Interaction|1|1|
+|Spatial Interaction|0|0|
+
+
+3.Sub System 3
+
+
+|**|Sub System 1|Sub System 2| 
+|--|------------|------------|
+|Energy Interaction|1|1|
+|Data Interaction|0|0|
+|Material Interaction|1|1|
+|Spatial Interaction|0|0|
+
+
+
+
+
+
+
 
 
 
