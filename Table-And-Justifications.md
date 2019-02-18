@@ -59,13 +59,13 @@ Design 1.
 |SI.NO|Sub System|
 |-----|----------|
 |1|Movement|
-|2|Collection of Waste
-|3|Dumping
+|2|Collection of Waste|
+|3|Dumping|
 
 1.Sub System 1
 
 
-|**|Sub System 2|Sub System 3| 
+|**|Sub System 2|Sub System 3|
 |--|------------|------------|
 |Energy Interaction|1|1|
 |Data Interaction|0|0|
