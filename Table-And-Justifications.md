@@ -50,6 +50,10 @@ Efficiency|8
 | |Cost|10|+|Cost is also under given budget|  
 
 ## The best concept selected
+Design 1.
+
+![whatsapp image 2019-02-18 at 4 07 51 pm](https://user-images.githubusercontent.com/46965472/52945510-e1a0c980-3397-11e9-8d12-6bc87852dc9f.jpeg)
+
 
 |SI.NO|Sub System|
 |-----|----------|
