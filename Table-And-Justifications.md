@@ -52,7 +52,8 @@ Efficiency|8
 ## The best concept selected
 Design 1.
 
-![whatsapp image 2019-02-18 at 4 07 51 pm](https://user-images.githubusercontent.com/46965472/52945510-e1a0c980-3397-11e9-8d12-6bc87852dc9f.jpeg)
+![whatsapp image 2019-02-18 at 4 23 39 pm](https://user-images.githubusercontent.com/46965472/52946559-4c530480-339a-11e9-98fb-33e2039ff395.jpeg)
+
 
 
 |SI.NO|Sub System|
