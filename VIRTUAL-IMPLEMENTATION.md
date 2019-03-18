@@ -45,3 +45,6 @@
 
 ### WASTE CONTAINER
 ![Screenshot (74)](https://user-images.githubusercontent.com/46965472/54516157-26625500-4984-11e9-9e85-2500191d021f.png)
+
+### ASSEMBLY
+![Screenshot (75)](https://user-images.githubusercontent.com/46965472/54516331-9a046200-4984-11e9-889c-eacbfa15db72.png)
