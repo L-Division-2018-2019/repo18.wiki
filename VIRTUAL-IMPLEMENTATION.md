@@ -46,5 +46,8 @@
 ### WASTE CONTAINER
 ![Screenshot (74)](https://user-images.githubusercontent.com/46965472/54516157-26625500-4984-11e9-9e85-2500191d021f.png)
 
+### PVC PIPES
+![Screenshot (76)](https://user-images.githubusercontent.com/46965472/54516439-eb145600-4984-11e9-99f2-d5d4d6be37b1.png)
+
 ### ASSEMBLY
 ![Screenshot (75)](https://user-images.githubusercontent.com/46965472/54516331-9a046200-4984-11e9-889c-eacbfa15db72.png)
