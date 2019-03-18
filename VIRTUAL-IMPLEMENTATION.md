@@ -24,7 +24,7 @@
 ## BILL OF MATERIAL
 |Sl  No.|Part Name|Material with which the part is made of|Description about part|Quantity required|Fabrication Process|
 |-------|---------|---------------------------------------|----------------------|-----------------|-------------------|
-|1|Tube|Pvc|4mm diameter 200mm length|2|Cutting|
+|1|Tube|Pvc|4mm diameter 240mm length|2|Cutting|
 |2|Belt|Rubber sheet|150mmx320mm|1|Stitching|
 |3|Dc motor|-|12v,320rpm|5|-|
 |4|Two channel relay|For dc motor|-|5|-|
