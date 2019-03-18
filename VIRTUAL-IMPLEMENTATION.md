@@ -51,3 +51,6 @@
 
 ### WHEELS
 ![Screenshot (78)](https://user-images.githubusercontent.com/46965472/54516960-73472b00-4986-11e9-82a8-1303e5773fd6.png)
+
+### PROPELLERS
+![Propeller](https://user-images.githubusercontent.com/46965472/54517165-ee104600-4986-11e9-95dd-bb74edc59533.PNG)
