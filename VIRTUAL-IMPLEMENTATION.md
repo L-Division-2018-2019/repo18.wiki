@@ -6,6 +6,7 @@
 ![CONVEYOR](https://user-images.githubusercontent.com/46965472/54512265-a1723e00-4979-11e9-82da-1615fd9fe407.jpeg)
 
 ### WHEELS
+![WHEELS](https://user-images.githubusercontent.com/46965472/54512310-cbc3fb80-4979-11e9-8ac5-85a09b304777.jpeg)
 
 
 
