@@ -11,6 +11,9 @@
 ### PROPELERS
 ![PROPELLER](https://user-images.githubusercontent.com/46965472/54512322-d2eb0980-4979-11e9-898b-d5de6819e5c0.jpeg)
 
+### COMPLETE DIAGRAM
+
+<img width="608" alt="Screenshot (6)" src="https://user-images.githubusercontent.com/46965472/54515719-f070a100-4982-11e9-8be9-bced9d7c1452.png">
 
 
 
