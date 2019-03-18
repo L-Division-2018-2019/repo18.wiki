@@ -8,6 +8,9 @@
 ### WHEELS
 ![WHEELS](https://user-images.githubusercontent.com/46965472/54512310-cbc3fb80-4979-11e9-8ac5-85a09b304777.jpeg)
 
+### PROPELERS
+![PROPELLER](https://user-images.githubusercontent.com/46965472/54512322-d2eb0980-4979-11e9-898b-d5de6819e5c0.jpeg)
+
 
 
 
