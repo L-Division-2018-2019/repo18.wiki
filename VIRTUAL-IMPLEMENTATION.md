@@ -37,3 +37,8 @@
 |11|Battery|-|12v|1|-|
 |12|Boxes|Acrylic sheet|-|1|Cutting and bending|
 |13|jumping wires|-|to connect|-|-|
+
+
+### CONVEYOR BELT
+
+![WhatsApp Image 2019-03-18 at 1 40 59 PM](https://user-images.githubusercontent.com/46965472/54515988-b358de80-4983-11e9-86a7-d30ba03960c8.jpeg)
