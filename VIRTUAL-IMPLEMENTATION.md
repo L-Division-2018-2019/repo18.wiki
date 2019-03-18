@@ -42,3 +42,6 @@
 ### CONVEYOR BELT
 
 ![WhatsApp Image 2019-03-18 at 1 40 59 PM](https://user-images.githubusercontent.com/46965472/54515988-b358de80-4983-11e9-86a7-d30ba03960c8.jpeg)
+
+### WASTE CONTAINER
+![Screenshot (74)](https://user-images.githubusercontent.com/46965472/54516157-26625500-4984-11e9-9e85-2500191d021f.png)
