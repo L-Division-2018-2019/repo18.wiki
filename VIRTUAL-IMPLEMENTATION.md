@@ -1,5 +1,9 @@
 ## CIRCUIT DIAGRAM OF SUBSYSTEMS
 ### DETECTION
+![DETECTION](https://user-images.githubusercontent.com/46965472/54512226-80a9e880-4979-11e9-8ac0-6dde274b48e8.jpeg)
+
+### CONVEYOR
+
 
 
 
