@@ -3,6 +3,11 @@
 ![DETECTION](https://user-images.githubusercontent.com/46965472/54512226-80a9e880-4979-11e9-8ac0-6dde274b48e8.jpeg)
 
 ### CONVEYOR
+
+### 3D MODELLING
+![WhatsApp Image 2019-03-18 at 1 40 59 PM](https://user-images.githubusercontent.com/46965472/54515988-b358de80-4983-11e9-86a7-d30ba03960c8.jpeg)
+
+### CIRCUIT DIAGRAM
 ![CONVEYOR](https://user-images.githubusercontent.com/46965472/54512265-a1723e00-4979-11e9-82da-1615fd9fe407.jpeg)
 
 ### WHEELS
@@ -38,10 +43,6 @@
 |12|Boxes|Acrylic sheet|-|1|Cutting and bending|
 |13|jumping wires|-|to connect|-|-|
 
-
-### CONVEYOR BELT
-
-![WhatsApp Image 2019-03-18 at 1 40 59 PM](https://user-images.githubusercontent.com/46965472/54515988-b358de80-4983-11e9-86a7-d30ba03960c8.jpeg)
 
 ### WASTE CONTAINER
 ![Screenshot (74)](https://user-images.githubusercontent.com/46965472/54516157-26625500-4984-11e9-9e85-2500191d021f.png)
