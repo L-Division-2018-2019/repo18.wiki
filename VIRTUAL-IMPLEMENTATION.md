@@ -1,11 +1,16 @@
 ## CIRCUIT DIAGRAM OF SUBSYSTEMS
 ### DETECTION
 ![DETECTION](https://user-images.githubusercontent.com/46965472/54512226-80a9e880-4979-11e9-8ac0-6dde274b48e8.jpeg)
+## COLLECTION OF WASTE 
 
 ### CONVEYOR
 
 ### 3D MODELLING
 ![WhatsApp Image 2019-03-18 at 1 40 59 PM](https://user-images.githubusercontent.com/46965472/54515988-b358de80-4983-11e9-86a7-d30ba03960c8.jpeg)
+
+### WASTE CONTAINER
+![Screenshot (74)](https://user-images.githubusercontent.com/46965472/54516157-26625500-4984-11e9-9e85-2500191d021f.png)
+
 
 ### CIRCUIT DIAGRAM
 ![CONVEYOR](https://user-images.githubusercontent.com/46965472/54512265-a1723e00-4979-11e9-82da-1615fd9fe407.jpeg)
@@ -21,6 +26,9 @@
 
 ### PROPELERS
 ![PROPELLER](https://user-images.githubusercontent.com/46965472/54512322-d2eb0980-4979-11e9-898b-d5de6819e5c0.jpeg)
+
+![FLOW CHART MOVEMENT](https://user-images.githubusercontent.com/46965472/56853934-3d657100-694c-11e9-8741-2ece200731d9.png)
+
 
 ### COMPLETE DIAGRAM
 
@@ -50,14 +58,5 @@
 |13|jumping wires|-|to connect|-|-|
 
 
-### WASTE CONTAINER
-![Screenshot (74)](https://user-images.githubusercontent.com/46965472/54516157-26625500-4984-11e9-9e85-2500191d021f.png)
 
-### PVC PIPES
-![Screenshot (76)](https://user-images.githubusercontent.com/46965472/54516439-eb145600-4984-11e9-99f2-d5d4d6be37b1.png)
 
-### WHEELS
-![Screenshot (78)](https://user-images.githubusercontent.com/46965472/54516960-73472b00-4986-11e9-82a8-1303e5773fd6.png)
-
-### PROPELLERS
-![Propeller](https://user-images.githubusercontent.com/46965472/54517165-ee104600-4986-11e9-95dd-bb74edc59533.PNG)
