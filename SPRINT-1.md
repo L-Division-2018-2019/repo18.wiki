@@ -15,5 +15,6 @@ we have connected dc motors to the propellers and dc motor is connected to the b
 
 ## Built subsystem
 
+![base](https://user-images.githubusercontent.com/46965472/56885890-4ad54500-6a8b-11e9-9ad4-1ded9e0fc7a1.jpeg)
 
 
